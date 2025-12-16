@@ -8,6 +8,7 @@ module org.example.usabilidadaccesibilidad {
     requires net.synedra.validatorfx;
     requires org.kordamp.bootstrapfx.core;
     requires eu.hansolo.tilesfx;
+    requires javafx.graphics;
 
     opens org.example.usabilidadaccesibilidad to javafx.fxml;
     exports org.example.usabilidadaccesibilidad;
